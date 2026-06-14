@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Tela de Login</title>
+</head>
+<body>
+    <div class="container">
+        <div class="form-container" id="login">
+            <div class="logo-area">
+                <h1>Acesso</h1>
+                <p class="subtitle">Bem-vindo de volta</p>
+            </div>
+            
+            <div class="input-group">
+                <input type="email" name="email" id="email" placeholder="seu@email.com" autocomplete="off">
+                <span class="input-label">E-mail</span>
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="senha" id="senha" placeholder="••••••••" autocomplete="off">
+                <span class="input-label">Senha</span>
+            </div>
+            
+            <div class="options">
+                <label class="checkbox-custom">
+                    <input type="checkbox" name="lembre" id="lembre">
+                    <span>Lembrar-me</span>
+                </label>
+                <a onclick="trocarsenha()" href="#" class="forgot-link">Esqueceu a senha?</a>
+            </div>
+
+            <button onclick="logar()" class="btn btn-primary">Entrar</button>
+            <p class="message"></p>
+            
+            <div class="footer-text">
+                <p>Ainda não possui conta? <a onclick="registrar()" href="#" class="register-link">Criar uma</a></p>
+            </div>
+        </div>
+
+        <div class="form-container" id="registrar">
+            <div class="logo-area">
+                <h1>Cadastro</h1>
+                <p class="subtitle">Crie sua conta agora</p>
+            </div>
+            
+            <div class="input-group">
+                <input type="email" name="email" id="email_novo" placeholder="seu@email.com" autocomplete="off">
+                <span class="input-label">E-mail</span>
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="senha" id="senha_nova" placeholder="••••••••" autocomplete="off">
+                <span class="input-label">Senha</span>
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="confirme_senha" id="confirme_senha" placeholder="••••••••" autocomplete="off">
+                <span class="input-label">Confirme a senha</span>
+            </div>
+
+            <div class="button-group">
+                <button onclick="registrar()" class="btn btn-primary">Registrar</button>
+                <button onclick="voltar('registrar')" class="btn btn-secondary">Voltar</button>
+            </div>
+            
+            <p class="message"></p>
+        </div>
+
+        <div class="form-container" id="novasenha">
+            <div class="logo-area">
+                <h1>Redefinir Senha</h1>
+                <p class="subtitle">Insira sua nova senha</p>
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="senha_ant" id="senha_ant" placeholder="••••••••" autocomplete="off">
+                <span class="input-label">Senha atual</span>
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="senhanova" id="senhanova" placeholder="••••••••" autocomplete="off">
+                <span class="input-label">Nova senha</span>
+            </div>
+
+            <div class="button-group">
+                <button onclick="trocarsenha()" class="btn btn-primary">Alterar</button>
+                <button onclick="voltar('novasenha')" class="btn btn-secondary">Voltar</button>
+            </div>
+            
+            <p class="message"></p>
+        </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
